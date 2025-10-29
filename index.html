@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>نظام التصنيف التنموي للمحافظات</title>
+    <link rel="stylesheet" href="dashboard.css">
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+<body>
+    <div class="dashboard">
+        <header class="dashboard-header">
+            <h1>📊 نظام التصنيف التنموي للمحافظات</h1>
+            <p>منصة رقمية لاتخاذ القرارات الاستثمارية الذكية</p>
+        </header>
+
+        <div class="overview-cards">
+            <div class="card critical">
+                <h3>أولوية قصوى</h3>
+                <div class="number">2</div>
+                <p>محافظة تحتاج تدخلاً عاجلاً</p>
+            </div>
+            <div class="card high">
+                <h3>أولوية عالية</h3>
+                <div class="number">4</div>
+                <p>محافظة تحتاج دعمًا مكثفًا</p>
+            </div>
+            <div class="card medium">
+                <h3>أولوية متوسطة</h3>
+                <div class="number">3</div>
+                <p>محافظة قابلة للقفزة التنموية</p>
+            </div>
+            <div class="card low">
+                <h3>مستوى جيد</h3>
+                <div class="number">3</div>
+                <p>محافظة تحتاج تحسينات مستهدفة</p>
+            </div>
+        </div>
+
+        <div class="main-grid">
+            <div class="card chart-card">
+                <h3>🗺️ خريطة الأولويات التنموية</h3>
+                <div class="heat-map">
+                    <div class="map-item critical" data-gov="العاصمة">
+                        <span>العاصمة</span>
+                        <div class="score">78.2</div>
+                    </div>
+                    <div class="map-item critical" data-gov="معان">
+                        <span>معان</span>
+                        <div class="score">76.8</div>
+                    </div>
+                    <div class="map-item high" data-gov="المفرق">
+                        <span>المفرق</span>
+                        <div class="score">71.5</div>
+                    </div>
+                    <div class="map-item high" data-gov="الطفيلة">
+                        <span>الطفيلة</span>
+                        <div class="score">68.9</div>
+                    </div>
+                    <div class="map-item high" data-gov="العقبة">
+                        <span>العقبة</span>
+                        <div class="score">65.3</div>
+                    </div>
+                    <div class="map-item high" data-gov="جرش">
+                        <span>جرش</span>
+                        <div class="score">62.7</div>
+                    </div>
+                    <div class="map-item medium" data-gov="الكرك">
+                        <span>الكرك</span>
+                        <div class="score">58.4</div>
+                    </div>
+                    <div class="map-item medium" data-gov="مادبا">
+                        <span>مادبا</span>
+                        <div class="score">52.9</div>
+                    </div>
+                    <div class="map-item medium" data-gov="الزرقاء">
+                        <span>الزرقاء</span>
+                        <div class="score">48.6</div>
+                    </div>
+                    <div class="map-item low" data-gov="البلقاء">
+                        <span>البلقاء</span>
+                        <div class="score">45.2</div>
+                    </div>
+                    <div class="map-item low" data-gov="إربد">
+                        <span>إربد</span>
+                        <div class="score">41.8</div>
+                    </div>
+                    <div class="map-item low" data-gov="عجلون">
+                        <span>عجلون</span>
+                        <div class="score">38.5</div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="card chart-card">
+                <h3>📈 مقارنة المؤشرات التنموية</h3>
+                <canvas id="radarChart"></canvas>
+            </div>
+
+            <div class="card table-card">
+                <h3>📋 البيانات التفصيلية للمحافظات</h3>
+                <div class="table-container">
+                    <table id="governoratesTable">
+                        <thead>
+                            <tr>
+                                <th>المحافظة</th>
+                                <th>التصنيف</th>
+                                <th>المؤشر</th>
+                                <th>الصحة</th>
+                                <th>التعليم</th>
+                                <th>البطالة</th>
+                                <th>الإجراء</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+
+            <div class="card analysis-card">
+                <h3>⚠️ تحليل المخاطر والفرص</h3>
+                <div class="risk-list">
+                    <div class="risk-item high">
+                        <span class="risk-title">البطالة في العاصمة</span>
+                        <span class="risk-value">23%</span>
+                        <p>معدل بطالة مرتفع يحتاج تدخلاً عاجلاً</p>
+                    </div>
+                    <div class="risk-item medium">
+                        <span class="risk-title">الفجوة التعليمية في عجلون</span>
+                        <span class="risk-value">36.4</span>
+                        <p>أدنى مؤشر تعليمي على مستوى المحافظات</p>
+                    </div>
+                    <div class="risk-item opportunity">
+                        <span class="risk-title">الفرصة: البنية التحتية في الزرقاء</span>
+                        <span class="risk-value">56.4</span>
+                        <p>إمكانية تحويلها لمحرك تنموي</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="quick-reports">
+            <div class="card">
+                <h3>🚀 تقرير سريع للمدير التنفيذي</h3>
+                <div class="report-content">
+                    <p><strong>الوضع الحالي:</strong> 6 محافظات تحتاج تدخلاً عاجلاً</p>
+                    <p><strong>الفرصة الذهبية:</strong> تحسين البطالة يوفر 40% من الموارد</p>
+                    <p><strong>القرار المطلوب:</strong> إعادة توجيه الاستثمارات حسب الأولويات</p>
+                    <button class="btn-primary" onclick="generateReport()">توليد تقرير مفصل</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="dashboard.js"></script>
+</body>
+</html>
